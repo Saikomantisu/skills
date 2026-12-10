@@ -8,6 +8,7 @@ Each skill lives in its own directory with a `SKILL.md` file describing what it 
 
 - [astro-to-pagescms](astro-to-pagescms/) adds Pages CMS to an Astro site.
 - [yeet](yeet/) deploys a static site to a subdomain like `hungover-hyena`.
+- [i-have-adhd](i-have-adhd/) turns plans, guides and long task lists into small, timed, checkable steps.
 
 ## Third-party skills
 
